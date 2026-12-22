@@ -165,8 +165,8 @@ http://127.0.0.1:5000
 
 **Project:** CampusConnect AI  
 **Event:** IGNITE 2026  
-**Developer:** [Your Name]  
-**College:** [Your College Name]
+**Developer:** [koushik,satyachaitanya,sriram surya , akshay]  
+**College:** [RAGHU ENGINEERING COLLEGE]
 
 ---
 
