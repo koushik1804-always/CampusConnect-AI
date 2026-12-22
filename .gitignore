@@ -14,7 +14,6 @@ venv/
 
 # Database and generated PDF data
 campus.db
-pdf_chunks.json
 
 # Private or unapproved documents
 documents/*.pdf
