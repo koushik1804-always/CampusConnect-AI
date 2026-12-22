@@ -1,5 +1,5 @@
+<img width="1861" height="883" alt="Screenshot 2026-12-23 002254" src="https://github.com/user-attachments/assets/31c631e5-cd14-4e1d-8b92-a7a9ecfaac94" />
 
-<img width="1896" height="943" alt="Screenshot 2026-12-23 001828" src="https://github.com/user-attachments/assets/ad8b4663-124d-41b7-bce7-ee5bc9928a10" />
 <img width="1896" height="943" alt="Screenshot 2026-12-23 001828" src="https://github.com/user-attachments/assets/a3588b33-aad5-4dfb-a848-3c24331edfe4" />
 # 🎓 CampusConnect AI
 ### Your Smart College Information Assistant
