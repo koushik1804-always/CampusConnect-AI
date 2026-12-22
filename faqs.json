@@ -1,0 +1,144 @@
+
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "questions": [
+      "How can I apply for admission?",
+      "What is the admission process?",
+      "How do I join the college?"
+    ],
+    "telugu_questions": [
+      "కాలేజీలో అడ్మిషన్ ఎలా పొందాలి?"
+    ],
+    "keywords": ["admission", "apply", "join", "seat"],
+    "answer": "For admission details, please contact the college admissions office or check the official college admission notification."
+  },
+  {
+    "id": 2,
+    "category": "Fees",
+    "questions": [
+      "What is the college fee?",
+      "How can I pay my fees?",
+      "What are the fee payment details?"
+    ],
+    "telugu_questions": [
+      "కాలేజీ ఫీజు ఎంత?",
+      "ఫీజు ఎలా కట్టాలి?"
+    ],
+    "keywords": ["fees", "payment", "tuition", "fee"],
+    "answer": "Please contact the college accounts office for the latest fee structure and payment instructions."
+  },
+  {
+    "id": 3,
+    "category": "Examinations",
+    "questions": [
+      "When are the exams?",
+      "What is the examination timetable?",
+      "Where can I find exam dates?"
+    ],
+    "telugu_questions": [
+      "పరీక్షలు ఎప్పుడు జరుగుతాయి?"
+    ],
+    "keywords": ["exam", "examination", "timetable", "dates"],
+    "answer": "Please check the official examination notification or contact the examination branch for confirmed exam dates."
+  },
+  {
+    "id": 4,
+    "category": "Hostel",
+    "questions": [
+      "Is hostel facility available?",
+      "How can I apply for a hostel?",
+      "What are the hostel details?"
+    ],
+    "telugu_questions": [
+      "హాస్టల్ సౌకర్యం ఉందా?"
+    ],
+    "keywords": ["hostel", "accommodation", "room"],
+    "answer": "Please contact the college hostel office for availability, accommodation details and application procedures."
+  },
+  {
+    "id": 5,
+    "category": "Certificates",
+    "questions": [
+      "How can I get my study certificate?",
+      "How do I apply for certificates?",
+      "Where can I collect certificates?"
+    ],
+    "telugu_questions": [
+      "స్టడీ సర్టిఫికెట్ ఎలా పొందాలి?"
+    ],
+    "keywords": ["certificate", "study", "documents"],
+    "answer": "Please contact the college administrative office to request certificates and confirm the required documents."
+  },
+  {
+    "id": 6,
+    "category": "Timetable",
+    "questions": [
+      "What is the college timetable?",
+      "When do classes start?",
+      "What are the class timings?"
+    ],
+    "telugu_questions": [
+      "క్లాసులు ఎప్పుడు ప్రారంభమవుతాయి?"
+    ],
+    "keywords": ["timetable", "class", "schedule", "timings"],
+    "answer": "Please check the latest department timetable or contact your department office."
+  },
+  {
+    "id": 7,
+    "category": "Library",
+    "questions": [
+      "What are the library timings?",
+      "Can students borrow books?",
+      "How can I use the library?"
+    ],
+    "telugu_questions": [
+      "లైబ్రరీ సమయాలు ఏమిటి?"
+    ],
+    "keywords": ["library", "books", "reading"],
+    "answer": "Please contact the college library for its current timings, borrowing rules and membership details."
+  },
+  {
+    "id": 8,
+    "category": "Transport",
+    "questions": [
+      "Is college bus transportation available?",
+      "What are the bus routes?",
+      "How can I get a bus pass?"
+    ],
+    "telugu_questions": [
+      "కాలేజీ బస్సు సౌకర్యం ఉందా?"
+    ],
+    "keywords": ["bus", "transport", "routes", "pass"],
+    "answer": "Please contact the college transport office for available routes, timings and bus fee details."
+  },
+  {
+    "id": 9,
+    "category": "Placements",
+    "questions": [
+      "Does the college provide placements?",
+      "Which companies visit the campus?",
+      "How can I get placement training?"
+    ],
+    "telugu_questions": [
+      "కాలేజీలో ప్లేస్‌మెంట్స్ ఉన్నాయా?"
+    ],
+    "keywords": ["placement", "jobs", "companies", "training"],
+    "answer": "Please contact the college placement cell for current placement activities and training information."
+  },
+  {
+    "id": 10,
+    "category": "Contact",
+    "questions": [
+      "How can I contact the college office?",
+      "Where can I get college information?",
+      "Who should I contact for help?"
+    ],
+    "telugu_questions": [
+      "కాలేజీ ఆఫీసును ఎలా సంప్రదించాలి?"
+    ],
+    "keywords": ["contact", "office", "help", "information"],
+    "answer": "Please visit the official college website or contact the college administrative office."
+  }
+]

@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Database and generated PDF data
+campus.db
+pdf_chunks.json
+
+# Private or unapproved documents
+documents/*.pdf
+
+# Editor files
+.vscode/

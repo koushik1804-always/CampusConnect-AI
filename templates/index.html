@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect AI | College Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <div>
+                <h2>CampusConnect</h2>
+                <p>AI COLLEGE ASSISTANT</p>
+            </div>
+        </div>
+
+        <button class="new-chat" onclick="clearChat()">
+            + New Conversation
+        </button>
+
+        <div class="sidebar-section">
+            <p class="section-title">QUICK CATEGORIES</p>
+
+            <button class="category"
+                onclick="askQuestion('How can I apply for admission?')">
+                🎓 Admissions
+            </button>
+
+            <button class="category"
+                onclick="askQuestion('What is the college fee?')">
+                💳 Fees
+            </button>
+
+            <button class="category"
+                onclick="askQuestion('When are the exams?')">
+                📝 Examinations
+            </button>
+
+            <button class="category"
+                onclick="askQuestion('Is hostel facility available?')">
+                🏠 Hostel
+            </button>
+
+            <button class="category"
+                onclick="askQuestion('What are the library timings?')">
+                📚 Library
+            </button>
+
+            <button class="category"
+                onclick="askQuestion('Does the college provide placements?')">
+                💼 Placements
+            </button>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="online-dot"></span>
+            System ready
+        </div>
+
+    </aside>
+
+
+    <!-- Main Chat -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h3>College Helpdesk</h3>
+                <p>Ask anything about your college</p>
+            </div>
+
+            <div class="status">
+                <span class="online-dot"></span>
+                Online
+            </div>
+        </header>
+
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+
+                <div class="welcome-icon">✦</div>
+
+                <h1>How can I help you today?</h1>
+
+                <p>
+                    Welcome to CampusConnect AI.
+                    Ask your college-related questions
+                    in English or Telugu.
+                </p>
+
+                <div class="suggestions">
+
+                    <button onclick="askQuestion('How can I apply for admission?')">
+                        🎓 Admission details
+                    </button>
+
+                    <button onclick="askQuestion('How can I pay my fees?')">
+                        💳 Fee information
+                    </button>
+
+                    <button onclick="askQuestion('What is the examination timetable?')">
+                        📝 Exam timetable
+                    </button>
+
+                    <button onclick="askQuestion('Is hostel facility available?')">
+                        🏠 Hostel facilities
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Input Area -->
+        <footer class="input-area">
+
+            <form id="chatForm">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask your question here..."
+                    autocomplete="off"
+                    maxlength="500"
+                    required
+                >
+
+                <button type="submit" id="sendButton">
+                    Send ➤
+                </button>
+
+            </form>
+
+            <p class="disclaimer">
+                CampusConnect AI provides information from its
+                available FAQ database. Verify important details
+                with the college office.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
